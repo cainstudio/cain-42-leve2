@@ -1,0 +1,162 @@
+{
+ "schema": "cain42.leve2.report.v1",
+ "study": "LEVEL-E-2",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "SELF_REWRITING_OPERATOR_NOT_SUPPORTED",
+ "arms": {
+  "primary": {
+   "E": {
+    "cfg": [
+     16,
+     0.75,
+     0,
+     8
+    ],
+    "curve": [
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781
+    ],
+    "rate": 0.991781
+   },
+   "F": {
+    "cfg": [
+     16,
+     0.75,
+     0,
+     8
+    ],
+    "curve": [
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781
+    ],
+    "rate": 0.991781
+   },
+   "B": {
+    "cfg": [
+     32,
+     0.85,
+     0,
+     8
+    ],
+    "curve": [
+     0.991781,
+     0.992025,
+     0.989258,
+     0.992432,
+     0.99235,
+     0.990804
+    ],
+    "rate": 0.990804
+   },
+   "C": {
+    "cfg": [
+     16,
+     0.75,
+     0,
+     8
+    ],
+    "curve": [
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781,
+     0.991781
+    ],
+    "rate": 0.991781
+   },
+   "gate_F_gt_E": false,
+   "gate_F_gt_F1": false,
+   "gate_F_gt_C": false,
+   "gain": 0.0
+  },
+  "replication": {
+   "E": {
+    "cfg": [
+     16,
+     0.7,
+     0,
+     8
+    ],
+    "curve": [
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641
+    ],
+    "rate": 0.990641
+   },
+   "F": {
+    "cfg": [
+     16,
+     0.7,
+     0,
+     6
+    ],
+    "curve": [
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641
+    ],
+    "rate": 0.990641
+   },
+   "B": {
+    "cfg": [
+     16,
+     0.8,
+     1,
+     8
+    ],
+    "curve": [
+     0.989502,
+     0.992269,
+     0.990234,
+     0.991699,
+     0.991211,
+     0.991211
+    ],
+    "rate": 0.991211
+   },
+   "C": {
+    "cfg": [
+     16,
+     0.7,
+     0,
+     8
+    ],
+    "curve": [
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641,
+     0.990641
+    ],
+    "rate": 0.990641
+   },
+   "gate_F_gt_E": false,
+   "gate_F_gt_F1": false,
+   "gate_F_gt_C": false,
+   "gain": 0.0
+  }
+ },
+ "generations": 6,
+ "model_calls": 0,
+ "sesoi": 0.01,
+ "generated_at": "2026-12-01T03:30:48Z",
+ "finding": "The self-rewriting operator does not beat the fixed tuner: the fixed point survives an operator that can change its rule and search width.",
+ "sealed": false
+}
